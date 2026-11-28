@@ -17,7 +17,7 @@ Filtre gerçek bir oyunun (Wordly) takma ad alanından çıktı. Canlıda deneni
 Metin önce sadeleştirilir:
 
 - **Türkçe harfler ASCII'ye iner, harfler küçülür:** `IŞIK` → `isik`, `Çağrı` → `cagri`.
-- **Rakamla yazılan harfler geri çevrilir:** `0r0spu` → `orospu` (0→o, 1→i, 3→e, 4→a, 5→s, 7→t).
+- **Rakamla yazılan harfler geri çevrilir:** `0r0spu` → `orospu` (0→o, 1→i, 2→iki, 3→e, 4→a, 5→s, 7→t; `s2m` → `sikim`).
 - **Harf tekrarı yakalanır:** `ooorospuuu`.
 - **Aradaki işaretler atlatmaz:** harf dışı her şey atılmış hâline de bakılır (`o.r.o.s.p.u`, `s i k`).
 

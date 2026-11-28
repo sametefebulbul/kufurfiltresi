@@ -84,9 +84,9 @@ class KufurFiltresi(
             )
         }}
 
-        /** Rakamla yazılmış harfleri geri çevirir: "0r0spu" → "orospu". */
+        /** Rakamla yazılmış harfleri geri çevirir: "0r0spu" → "orospu", "s2m" → "sikim". */
         fun leet(s: String): String =
-            s.replace('0', 'o').replace('1', 'i').replace('3', 'e').replace('4', 'a').replace('5', 's').replace('7', 't')
+            s.replace('0', 'o').replace('1', 'i').replace("2", "iki").replace('3', 'e').replace('4', 'a').replace('5', 's').replace('7', 't')
 
         // Her harf tekrarlanabilir: "ooorospuuu" da yakalanır.
         private fun alt(kokler: List<String>): String? =

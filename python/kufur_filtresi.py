@@ -18,7 +18,7 @@ LISTE = Path(__file__).resolve().parent.parent / "liste.json"
 
 _FOLD = str.maketrans({"İ": "i", "I": "i", "ı": "i", "î": "i", "Î": "i", "â": "a", "Â": "a", "û": "u", "Û": "u", "ü": "u", "Ü": "u",
                        "ç": "c", "Ç": "c", "ğ": "g", "Ğ": "g", "ö": "o", "Ö": "o", "ş": "s", "Ş": "s"})
-_LEET = str.maketrans({"0": "o", "1": "i", "3": "e", "4": "a", "5": "s", "7": "t"})
+_LEET = str.maketrans({"0": "o", "1": "i", "2": "iki", "3": "e", "4": "a", "5": "s", "7": "t"})
 
 
 def katla(s: str) -> str:
@@ -27,7 +27,7 @@ def katla(s: str) -> str:
 
 
 def leet(s: str) -> str:
-    """Rakamla yazılmış harfleri geri çevirir: "0r0spu" → "orospu"."""
+    """Rakamla yazılmış harfleri geri çevirir: "0r0spu" → "orospu", "s2m" → "sikim"."""
     return s.translate(_LEET)
 
 

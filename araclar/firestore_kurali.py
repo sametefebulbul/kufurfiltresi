@@ -54,7 +54,7 @@ print(f"""    // kufurfiltresi sürüm {veri["surum"]}, kategoriler: {", ".join(
       return n.replace('[İIıîÎ]', 'i').replace('[âÂ]', 'a').replace('[ûÛüÜ]', 'u').replace('[çÇ]', 'c')
         .replace('[ğĞ]', 'g').replace('[öÖ]', 'o').replace('[şŞ]', 's').lower();
     }}
-    function kfLeet(s) {{ return s.replace('0', 'o').replace('1', 'i').replace('3', 'e').replace('4', 'a').replace('5', 's').replace('7', 't'); }}
+    function kfLeet(s) {{ return s.replace('0', 'o').replace('1', 'i').replace('2', 'iki').replace('3', 'e').replace('4', 'a').replace('5', 's').replace('7', 't'); }}
     function kfHarf(s) {{ return s.replace('[^a-z]', ''); }}
     function kfVar(s) {{ return kfHer(kfHarf(s)) || kfSoz(kfHarf(s)) || kfSoz(s) || kfBas(kfHarf(s)) || kfBas(s); }}
     function kufurYok(ad) {{ return !kfVar(kfKatla(ad)) && !kfVar(kfLeet(kfKatla(ad))); }}""")

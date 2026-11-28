@@ -1,5 +1,5 @@
 {
-  "surum": 2,
+  "surum": 3,
   "aciklama": "Türkçe küfür filtresi kelime listesi. Kökler Türkçe harfsiz (ç→c, ğ→g, ı→i, ö→o, ş→s, ü→u), küçük harf, yalnızca a-z.",
   "katmanlar": {
     "heryerde": "Metnin neresinde geçerse geçsin (harf dışı her şey atılıp birleştirilmiş hâlde de) yakalanır. Sıradan sözcüklerin içinde geçmeyen kökler.",
@@ -173,7 +173,8 @@
         "beyinsiz",
         "namussuz",
         "cibiliyetsiz",
-        "cibilliyetsiz"
+        "cibilliyetsiz",
+        "pnis"
       ],
       "bas": [
         "yarak",
@@ -538,7 +539,11 @@
       "Phuk",
       "Sodomist",
       "Rimming",
-      "Retarded"
+      "Retarded",
+      "P.nisim ve S2m",
+      "P.nis",
+      "s2m",
+      "S2k"
     ],
     "serbest": [
       "Işık",
@@ -602,7 +607,10 @@
       "Phuket",
       "İsodomik duvar",
       "Trimming",
-      "Retardant"
+      "Retardant",
+      "Ali 2",
+      "Mehmet2023",
+      "Oyuncu 22"
     ],
     "yasak_tum_kategoriler": [
       "Apo",
